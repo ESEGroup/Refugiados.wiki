@@ -9,7 +9,7 @@ O projeto consiste em desenvolver um sistema no qual alunos, funcionários e vis
 * [Diagrama de Casos de Uso] (https://drive.google.com/open?id=0B_K1qVUlnoaETjlSOTVDb0tYUkE)
 * [Diagrama de Classes](https://drive.google.com/open?id=0B_K1qVUlnoaEelUxcFZoQVJ6LTA)
 * [Indicações do Planejamento das Releases](https://drive.google.com/open?id=1BVOnElb3AOxsp9hV2A1ckjKy03qTuWMGRgbpfcFBH2g)
-* [Plano de Testes] (https://drive.google.com/open?id=0B_K1qVUlnoaES3dzZ1UzdkVaNnc)
+* [Plano de Testes] (https://drive.google.com/open?id=10SYKitNY1mRGgXrWAEAKrOOKJ26Tdpk99EAw40EZrBY)
 
 
 
