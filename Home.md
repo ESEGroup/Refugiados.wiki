@@ -10,6 +10,7 @@ O projeto consiste em desenvolver um sistema no qual alunos, funcionários e vis
 * [Diagrama de Classes](https://github.com/ESEGroup/Refugiados/blob/master/artifacts/Diagrama_de_Classes.png)
 * [Indicações do Planejamento das Releases](https://github.com/ESEGroup/Refugiados/blob/master/artifacts/Planejamento_Release.xlsx)
 * [Plano de Testes] (https://github.com/ESEGroup/Refugiados/blob/master/artifacts/Plano_de_Testes.pdf)
+* [Apresentação](https://github.com/ESEGroup/Refugiados/blob/master/artifacts/Apresenta%C3%A7%C3%A3o.pdf)
 
 
 
