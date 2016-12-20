@@ -16,7 +16,6 @@ O projeto consiste em desenvolver um sistema no qual alunos, funcionários e vis
 ### **Equipe de Desenvolvimento**:
 * [Allan Chyaromont](https://github.com/AllanChyaromont)
 * [Matheus Toledo](https://github.com/matttoledo)
-* [Mayara Aragão] (https://github.com/mayaraaragao)
 * [Paulo Cabral] (https://github.com/paulocsanz)
 * [Yago Carvalho] (https://github.com/yagoocarvalho)
 
